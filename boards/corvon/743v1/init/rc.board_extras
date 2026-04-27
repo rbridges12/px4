@@ -5,3 +5,5 @@
 
 # enable onboard OSD chip
 # atxxxx start -s
+
+. ${R}etc/init.d/rc.mavlink
